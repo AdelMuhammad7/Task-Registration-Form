@@ -1,6 +1,7 @@
 import { X } from "lucide-react";
+import type { MessageAlertProps } from "../../types/Types";
 
-function MessageAlert({ openMsg, msgType, message, setOpenMsg }) {
+function MessageAlert({ openMsg, msgType, message, setOpenMsg }: MessageAlertProps) {
   return (
     <div
       className={`flex justify-center items-center w-[90vw] max-w-xs min-h-12 z-50 border rounded bg-background absolute top-5 transition-all duration-500 ${

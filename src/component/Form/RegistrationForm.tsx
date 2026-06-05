@@ -1,3 +1,5 @@
+import type { RegistrationFormProps } from "../../types/Types";
+
 function RegistrationForm({
   onSubmit,
   name,
@@ -10,7 +12,7 @@ function RegistrationForm({
   setConfirmPassword,
   handleCover,
   handleUncover,
-}) {
+}: RegistrationFormProps) {
   return (
     <form
       onSubmit={onSubmit}

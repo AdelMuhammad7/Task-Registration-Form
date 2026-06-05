@@ -26,7 +26,7 @@ export function useRegistrationForm() {
   }, [message]);
 
   // function to handel submit
-  const onSubmit = (e) => {
+  const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setMessage("");
 

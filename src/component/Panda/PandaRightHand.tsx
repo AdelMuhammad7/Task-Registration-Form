@@ -1,4 +1,6 @@
-function PandaRightHand({isCoveringEyes}) {
+import type { CoveringEyesProps } from "../../types/Types";
+
+function PandaRightHand({ isCoveringEyes }: CoveringEyesProps) {
   return (
     <div
       className={`w-5 h-10 bg-primary rounded-b-2xl absolute right-4 z-20 transition-all duration-300 ease-out ${
